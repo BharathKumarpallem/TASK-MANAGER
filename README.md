@@ -1,73 +1,109 @@
-# Welcome to your Lovable project
+# Task Manager Application
 
-## Project info
+## 📌 Project Overview
 
-**URL**: https://lovable.dev/projects/fc3b5c7e-8b72-4ac0-9375-6de36251940d
+A modern, responsive, and fully customizable **Task Manager Application** built using:
 
-## How can I edit this code?
+* **React**
+* **TypeScript**
+* **Vite**
+* **Tailwind CSS**
+* **shadcn/ui Components**
 
-There are several ways of editing your application.
+This project provides an elegant UI for creating, managing, organizing, and tracking your daily tasks.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/fc3b5c7e-8b72-4ac0-9375-6de36251940d) and start prompting.
+## 🚀 Features
 
-Changes made via Lovable will be committed automatically to this repo.
+* Add, edit, and delete tasks
+* Mark tasks as completed
+* Filter tasks (All / Active / Completed)
+* Responsive UI with clean and minimal design
+* Uses modern React (Hooks + TypeScript)
+* Reusable UI components with shadcn/ui
+* Fast Vite dev server
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠️ How to Edit or Modify This Project
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+You can customize this project however you like. Follow any method below.
 
-Follow these steps:
+### **➡️ Option 1: Edit in Your Local IDE (VS Code, WebStorm, etc.)**
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Step 1: Clone the repository
+git clone <YOUR_REPOSITORY_URL>
 
-# Step 2: Navigate to the project directory.
+# Step 2: Go to the project folder
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Step 3: Install all required packages
+yarn install   # or npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+# Step 4: Start the development server
+yarn dev       # or npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Your app will now run locally and refresh automatically as you edit code.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
 
-**Use GitHub Codespaces**
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
+## 🧩 Tech Stack
 
 This project is built with:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+* **React** – Component-based UI
+* **TypeScript** – Type safety and better tooling
+* **Vite** – Fast development and optimized builds
+* **Tailwind CSS** – Utility-first styling
+* **shadcn/ui** – Beautiful reusable components
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/fc3b5c7e-8b72-4ac0-9375-6de36251940d) and click on Share -> Publish.
+## 📦 Project Structure
 
-## Can I connect a custom domain to my Lovable project?
+```
+├── src
+│   ├── components
+│   ├── pages
+│   ├── hooks
+│   ├── utils
+│   └── App.tsx
+├── public
+├── package.json
+└── vite.config.ts
+```
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🌐 Deployment Options
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+You can deploy this project on any modern hosting platform:
+
+### **Vercel (Recommended)**
+
+* Connect your GitHub repo
+* Import this project
+* Deploy instantly
+
+
+
+### **GitHub Pages**
+
+```
+npm run build
+npm run deploy
+```
+
+### **Render**
+
+* New Static Site → Connect Repo → Set build command:
+
+```
+npm run build
+```
+
+* Publish folder: `dist`
+
